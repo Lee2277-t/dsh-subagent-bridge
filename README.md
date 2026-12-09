@@ -1,5 +1,7 @@
 # dsh-subagent-bridge
 
+> **这不是 GitHub Fork。** 本仓库是 [Dogtiti/dsh-subagent-bridge](https://github.com/Dogtiti/dsh-subagent-bridge)（MIT）的镜像副本，保留上游版权（见 `LICENSE`、`NOTICE`），只额外加了一个打包形状测试。插件本身请以上游仓库为准。
+
 > **这是 fork。** 本仓库基于 [Dogtiti/dsh-subagent-bridge](https://github.com/Dogtiti/dsh-subagent-bridge)（MIT），保留上游版权与许可；本地维护的分支用于本机 DSH Desktop 环境，并附带打包形状测试（`node test/package.test.mjs`）。上游是插件的主要来源，问题优先反馈给上游。
 
 > Let Codex or Claude Code drive DeepSeek Harness sessions as subagents — and let DSH drive them back.

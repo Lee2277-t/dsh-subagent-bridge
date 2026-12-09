@@ -1,0 +1,9 @@
+dsh-subagent-bridge（本 fork 的分支）
+
+原项目：dsh-subagent-bridge
+原作者：Dogtiti
+上游地址：https://github.com/Dogtiti/dsh-subagent-bridge
+许可：MIT（见 LICENSE；版权归上游作者）
+
+本仓库是上游项目的 fork，用于本机 DSH Desktop 环境。上游代码与许可声明均保留；
+本仓库不声明对上游代码的所有权。
